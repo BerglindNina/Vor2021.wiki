@@ -1,4 +1,4 @@
-#Lýsing
+###Lýsing
 Ég tók allt sem var hægt að taka úr tölvu en það sem ég náði ekki að fjarlægja reyndi ég að taka úr sambandi.  Ég losaði allar snúrur sem hægt var að losa án þess að eiðileggja ekki neitt.  Ég passaði mig að eiga ekkert við <br>
 <br>
 Ég byrjaði að taka hliðina af sem er með loftgötonum með því að fjarlægja 2 skrúfur á hliðinni.<br>
