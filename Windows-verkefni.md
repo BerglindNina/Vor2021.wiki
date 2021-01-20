@@ -2,16 +2,22 @@
 - Eingar spurningar  <br> 
 ### Liður 10.3.1.4 
 What optons are available in the Drive tap?<br>
-- <br>
+- Driver Details<br>
+- Update Driver<br>
+- Roll Back Driver<br>
+- Disable Devvice<br>
+- Uninstall Device<br>
 After finalizing the Windows installation, what else cen you do to improve experience<br>
 - <br>
 ### Liður 3.1.2.5
 What key or combination of keys is used to run Setup on your computer?<br>
-- <br>
+- DEL<br>
 Who is the manufacturer of the BIOS?<br>
-- <br>
+- American Megatrends<br>
+- Insyde Software<br>
+- Phoenix Technologies and Byosoft<br>
 Which BIOS version is instalef in your computer?<br>
-- <br>
+- Version 10.0.19042.631<br>
 What is current BIOS version available for the motherbord?<br>
 - <br>
 What features, if any, have been added to the new BIOS version?<br>
