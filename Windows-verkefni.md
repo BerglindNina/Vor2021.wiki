@@ -43,13 +43,11 @@
 > 1.94 GB <br>
 4. What tabs are listed in the ITE Test Document Properties window?<br>
 > General and Details<br>
-5. What tabs are listed in the ITE Test Document Properties windows?<br>
-> <br>
-6. What happens if you do not run as administrator when tou open the command prompt?<br>
-> <br>
-7. What type of File System is used for the ITE(I:) drive?<br>
+5. What happens if you do not run as administrator when you open the command prompt?<br>
+> Hann hefur full réttindi til að gera allt sem hann vill því annars hefuru takmörkuð réttindi<br>
+6. What type of File System is used for the ITE(I:) drive?<br>
 > NTFS<br>
-8. What are the tabs in the ITE(I:) Properties window?<br>
+7. What are the tabs in the ITE(I:) Properties window?<br>
 > Gerneral
 > Tools
 > Hardware
@@ -58,36 +56,82 @@
 > ReadyBoost
 > Quota
 > Customize<br>
-9. When the volume was FAT32, there were six tabs. What ars the names of the new tabs theet were added after the volume was comverted to NTFS?<br>
-> <br>
-10. What are the tabs in the **ITE TEST Document Properties** window?<br>
-> <br>
-11. hen the volume was FAT32, there where three tabs. What is the name of the new tab that was added after the volume was converted to NTFS ?<br>
-> <br>
-12. Why is there an addtional Security tab in the properties window of documents stored in an NTFS volume? <br>
-> <br>
-### Liður 11.1.2.
-List some of the icons thet are on the Desktop<br>
-- <br>
-What type of information is available on the Desktop and Taskbar?<br>
-- <br>
-Name a few applications listed in the Star Menu<br>
-- <br>
-Right-click an application or a Windows title from within the Star Menu<br>
-- <br>
-What are the available options in the Task View settings?<br>
-- <br>
-What happend?<br>
-- <br>
-List some example of systam information below<br>
-- <br>
-What are the behavior options for the icons?<br>
-- <br>
-Click Turn system icons on or off.  List the system icons thet cen be enabled<br>
-- <br>
-What can you do in the Notifcation and actions Settings window?<br>
-- <br>
+8. When the volume was FAT32, there were six tabs. What ars the names of the new tabs theet were added after the volume was comverted to NTFS?<br>
+> quota, security<br>
+9. What are the tabs in the **ITE TEST Document Properties** window?<br>
+> Readyboost previous version, quota, customize, general, tools, hardware, sharing, security<br>
+10. hen the volume was FAT32, there where three tabs. What is the name of the new tab that was added after the volume was converted to NTFS ?<br>
+> quota<br>
+11. Why is there an additional Security tab in the properties window of documents stored in an NTFS volume? <br>
+> NTFS incorporates additional security features and extended attributes. The security tab provides a way to display and change permissions of the documents.<br>
+### Liður 11.1.2.10
+1. List some of the icons thet are on the Desktop<br>
+> Recycle Bin, Microsoft Edge<br>
+2. What type of information is available on the Desktop and Taskbar?<br>
+> Example: shortcut to recycle bin, stored files on the desktop, icon of open application, date and time, network connection, and speaker volume.<br>
+3. Name a few applications listed in the Star Menu<br>
+> Some of the examples: Calculator, Command Prompt, and Windows Media Player.<br>
+4. What are some of the available options?<br>
+> Windows 10 and 8.x: Uninstall, Resize, Unpin from Start and Pin to taskbar.<br>
+5. What are the available options in the Taskbar settings?<br>
+> Depending on the Windows OS version: Lock the taskbar, Auto-hide the taskbar, and Use small icons or Use small taskbar buttons.<br>
+6. What are the available options in the Task View settings?<br>
+> Adding a desktop, moving applications to a different desktop<br>
+7. What happened?<br>
+> You are able to have the same application running on each Desktop Task Views.<br>
+8. List some examples of system information below.<br>
+> System information such as battery levels, network information, and volume level.<br>
+9. What are the behavior options for the icons?<br>
+>  Show icon and notifications, hide icon and notifications, and only show notifications.<br>
+10. Click Turn system icons on or off. List the system icons that can be enabled.<br>
+>Some of the example: Clock, Volume, Network, Power, Action Center.<br>
+11. What can you do in the Notification & actions Settings window?<br>
+> In this window, you can add or remove quick actions or even rearrange the quick action icons, show / hide notifications and choose which apps can display notifications in the notification area.<br>
 ### Liður 11.1.3.4 
+1. What happened?
+> The browser window closed, and it is no longer listed in Task Manager.
+2. What options are available?
+> Windows 10: End task, Run new task, Always on top, Search online.<br>
+3. What statuses are listed?<br>
+> Stopped and Running.<br>
+4. What are the available actions that can be taken?<br>
+> but may include start, stop, restart, open services, search online, etc.<br>
+5. What is the current utilization of the CPU?<br>
+> The example displays 23%.
+6. How many streams of instructions (i.e. Threads) are currently running?<br>
+> The example displays 491.
+7. How many Apps, Background processes, and Windows processes (i.e Processes) are currently running?<br>
+> The example displays 37.<br>
+8. What is the total physical memory (MB)?<br>
+> The example shows 2GB <br>
+9. What is the available physical memory (MB)?<br>
+> The example displays 1.3 GB.<br>
+10. How much physical memory (MB) is being used by the computer?<br>
+> 669 MB.<br>
+11. What is the link speed? What type of Ethernet Adapter is in use on this computer?<br>
+> The example shows that it is Ethernet.<br>
+12. What type of network connection (i.e Connection type) is in use?<br>
+> Ethernet, 802.11a, 802.11b, 802.11g, 802.11n, 802.11ac, etc<br>
+13. What is the IPv4 address of the PC? Note: This information is not available in the Networking tab in Windows 7.<br>
+> The examples shows 192.168.55.60.
+14. What effect does this have on the columns?<br>
+> Clicking the Memory heading causes the processes to be sorted by the amount of memory each process is using. Each time you click the Memory heading, it reverses the order (largest to smallest, then smallest to largest).<br>
+15. What affect does this have on the Memory column?br>
+> The column now displays memory usage in percentage values.
+16. How could this be useful?<br>
+> Displaying processes in this way can assist an administrator in determining what services may be causing memory issues by showing how much available memory is being used by each service.<br>
+17. The listed processes are divided by categories. What categories are listed?<br>
+>  The example shows 3 categories: Apps, Background processes, and Windows processes.<br>
+18. Right-click a username. What are the available options?<br>
+>  Expand, Disconnect, and Manage user accounts.
+19. The Startup tab lists the processes that are started automatically during Windows startup. Click the Startup tab. Right-click a process and list the available options below.
+>  Disable, Open file location, Search online, and Properties.
+20. What type of information can you get from this list?
+> CPU time, network data usage, and data uploads and downloads
+21. The Details tab displays process information such as process ID (PID), status, and memory utilization. Right-click a process and list the available options below.<br>
+> End task, End process tree, Set priority, Set affinity, Analyze wait chain, UAC virtualization, Create dump file, Open file location, Search online, Properties, and Go to service(s).<br>
+22. Why is it important for an administrator to understand how to work within the Task Manager?<br>
+> The Task Manager can be a valuable tool for an administrator when troubleshooting problems with a Windows PC. It provides information about CPU, memory, disk, and network usage. It also provides a way to end tasks or cancel processes.
 ### Liður 11.1.4.11 
 ### Liður 11.2.1.5 
 ### Liður 11.2.2.3 
