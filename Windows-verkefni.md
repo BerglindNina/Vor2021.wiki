@@ -133,6 +133,34 @@
 22. Why is it important for an administrator to understand how to work within the Task Manager?<br>
 > The Task Manager can be a valuable tool for an administrator when troubleshooting problems with a Windows PC. It provides information about CPU, memory, disk, and network usage. It also provides a way to end tasks or cancel processes.
 ### Liður 11.1.4.11 
+1. What happened with Folder1 and Folder2 on the Desktop?<br>
+> The new folders are displayed on the Desktop. After moving Folder2 into Folder1, only Folder1 on the Desktop.<br>
+2. What is the file extension for the text document?
+> The file extension is .txt.
+3. How would you do it?
+> Right-click the text document > click Copy. Open Folder2 and right-click Paste. Or click the text document, click Copy to in the Ribbon Home menu, and click Choose location and select Folder2.
+4. What are the attributes associated with this file?
+> A for Archive.
+5. What is the complete path to Folder3? (Hint: One way to find this information is in the folder properties.)
+>For example, 10.5 GB free out of 24.4GB.
+6. In Windows 8.x and 10, which directories are listed under Folders? (Note: There is no Folders heading in Windows Explorer.)
+>The folders are Desktop, Downloads, Documents, Pictures, Music, and Videos.
+7. What happened? Why would you want to do this?
+>The folder is now listed under the headings Quick Access or Favorites. This provides a link to the folder and allows for quick access to a nested folder from File Explorer or Windows Explorer.
+8. What are folders listed in the Local Disk (C:)?
+>  The listed folders are PerfLogs, Program Files, Program Files (x86), Users, and Windows.
+9. Open the Users folder. List all the folders in the directory.
+> Public is one of the folders. The rest of the folders should be the name of the users on the PC.
+10. Were you able to open it? Explain.
+> Yes. You have the permission to access folder owned by you.
+11. Were you able to open it? Explain. (Note: Windows 7 does not display other users’ folders.)
+> If the user account has administrative privileges, you may be able to open the user folder of a standard user. A standard user cannot open the folder of administrative privileges without the credentials of the administrative user.
+12. Open the Public folder. List all the folders in the directory.
+> Some of the folders in the directory are Public Documents, Public Downloads, Public Music, Public Pictures, and Public Videos.
+13. Which folders or files listed under the Libraries heading?
+>  Documents, Music, Pictures, and Videos.
+14. How would you remove the directory of Folder1 from the library without deleting Folder1 and its contents from the computer?
+> Select the Folder1 library location and click Remove and then click OK.
 ### Liður 11.2.1.5 
 ### Liður 11.2.2.3 
 ### Liður 11.2.5.8 
