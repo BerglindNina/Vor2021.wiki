@@ -8,7 +8,7 @@
 > Disable Devvice<br>
 > Uninstall Device<br>
 2. After finalizing the Windows installation, what else cen you do to improve experience<br>
-> Mér dettur ekkert í hug<br>
+> I don´t know<br>
 ### Liður 3.1.2.5
 1. What key or combination of keys is used to run Setup on your computer?<br>
 > DEL<br>
@@ -33,7 +33,7 @@
 1. What is the default installation location for Packet Trecer?<br>
 > C:\Program Files\Cisco Packet Tracer 5.3.3<br>
 2. Why dose Microsoft recommend using Uninstall or change a program to remove an installed application?<br>
-> Eiða öllum upplýsingum við önnur forrit<br>
+> Sometimes, the uninstall software does not fully remove all of the files and settings created by the application during installation. The Microsoft Windows Uninstall or change a program utility removes the application completely.
 ### Liður 10.2.1.8 
 1. What type of File System is used on the NEW VOLUME (I:)?<br>
 > FAT32<br>
@@ -44,7 +44,7 @@
 4. What tabs are listed in the ITE Test Document Properties window?<br>
 > General and Details<br>
 5. What happens if you do not run as administrator when you open the command prompt?<br>
-> Hann hefur full réttindi til að gera allt sem hann vill því annars hefuru takmörkuð réttindi<br>
+> Access will be denied because you do not have sufficient privileges to run the command.
 6. What type of File System is used for the ITE(I:) drive?<br>
 > NTFS<br>
 7. What are the tabs in the ITE(I:) Properties window?<br>
@@ -358,8 +358,53 @@ C:\Users\ITEUser\\ITEfolder3\ITEfolder4> md ITEfolder5
 10. What are the advantages of using CLI vs. GUI?
 >  For example, the commands in the CLI in Windows have not changed in the different Windows versions. The GUI interfaces in different Windows versions have changed dramatically.
 ### Liður 11.4.3.2 
+1. What is the option to fix errors on the drive?
+> /F
+2. What is the option to force the volume to dismount first if necessary?
+> /X
+3. What is the option to locate bad sectors and recover readable information?
+> /R
+4. What happened? Explain. 
+> Access was denied because you do not have sufficient privileges.
+5. What is the file system of the drive?
+> The common file systems available in Windows are FAT, FAT32, and NTFS.+
+6. What option is used to determine the maximum number of bytes that the volume can be shrink by?
+> QUERYMAX
+7. What is the maximum number of reclaimable bytes?
+> Enter shrink desired=500 to reduce the size of volume by 500 megabytes.
+DISKPART> shrink desired=500
 ### Liður 11.4.4.2 
+1. What command would you use to display the results of tasklist one page at a time?
+> The command would be tasklist | more.
+2. What is the option to list the modules that are associated with a task?
+> /M
+3. What command would you use if you want to find all the tasks that use the module oleaut32.dll? List a few tasks that uses oleaut32.dll.
+>  The command is tasklist /M oleaut32.dll. Wildcard * can also be substituted for part of oleaut32.dll. An example would be tasklist /M ole32*. Some of the examples are notepad.exe, explorer.exe, iexplorer.exe, and MicrosoftEdge.exe.
+4. What command would you use to find out all the tasks that are associated with your username?
+> In this example, the command would be tasklist /fi “username eq iteuser“. Substitute your username for iteuser in the example.
+5. What command would you use to find out all the processes that have been running for more than 1 hour and 40 minutes?
+> The command is tasklist /FI “cputime gt 01:40:00″.
+6. What command would you use if you wanted to terminate all process owned by a particular user?
+>  In this example, you would use “taskkill /FI “username eq ITEUser”.
+7. What option would you use if you only wanted to scan the integrity of all the protected system files?
+> /verifyonly
+8. What would you add to the command so you can view the output one page at a time?
+> Add | more to the end of the command; so the command becomes dism /online /get-drivers /all /format:table | more
+9. Enter the command to log off your computer. Record the command below.
+> C:\Windows\system32> shutdown /l
+10. Record the command below. What warning message did you see?
+> C:\Windows\system32> shutdown /s /t 30. Windows will shut down in 2 minutes.
+11. What command would you use to abort the shutdown?
+> C:\Windows\system32> shutdown /a
 ### Liður 11.4.5.3 
+1. When does the password expire?
+> The /delete option can be used to delete the user account.
+2. Network Resource:
+> Answer varies.
+3. Username:
+> BerglindNina
+4. What is the local drive letter assigned to the connected resource?
+> Y
 ### Liður 11.5.2.4 
 1. What is the name of your computer? Provide your computer name and shared folder name to your partner.
 > DESKTOP-7240U51
@@ -387,7 +432,7 @@ C:\Users\ITEUser\\ITEfolder3\ITEfolder4> md ITEfolder5
 3. What CLI command would you use to get the IP address?
 > The IP address will vary. The CLI command is ipconfig.
 4. Username:
-> 
+> BerglindNina
 5. Password:
 > Sleppa
 6. What message is displayed on the remote computer and how much time is mentioned?
