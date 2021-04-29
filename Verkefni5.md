@@ -22,9 +22,11 @@
 - er truflunarpinni sem gerir stjórnandanum viðvart að ný gögn eru í vinnslu
 ---
    1. I2C notar message og address, hvað er það og hvernig virkar það?
+     -Með I2C eru gögn flutt í skilaboðum. Skilaboðum er skipt upp í ramma gagnanna. Hver skilaboð eru með heimilisfangaramma sem inniheldur tvöfalt heimilisfang þrælsins og einn eða fleiri gagnaramma sem innihalda gögnin sem send eru. Skilaboðin innihalda einnig upphafs- og stöðvunarskilyrði, lesa / skrifa bita og ACK / NACK bita á milli hvers gagnaramma:
    1. Hvað er hægt að senda mikið af gögnum (bits) í einu?
+     - 7 bita
    1. Hver er helsti munurinn á SPI og I2C? 
-
+     - SPI er ekki með start og stopp bita. I2C styður margvíslegan búnað á sömu tengibrautinni án viðbótarvallína (vinnur á grunni adressu tækisins): SPI þarf viðbótarmerki (þrælavallínur) eða línur til að stýra mörgum tækjum á sömu tengibraut. I2C hentar betur fyrir miklar vegalengdir.
 ---
 1. Útskýrðu hvað eftirfarandi kóði gerir:
    1. Wire.beginTransmission(ADDRESS); Hvaða ADDRESS eru ekki í boði?
