@@ -205,7 +205,7 @@ void loop() {
 ---
 ### Prufa 2
 
-Hér er ég að prófa augun og hvort bíllin begir í rétta átt sem hann gerir en því miður var ég með hann á standi svo það sést ílla 
+Hér er ég að prófa augun og hvort bíllin begir í rétta átt sem hann gerir en því miður var ég með hann á standi svo það sést ílla en það heirist að dekkin stoppa og fara í aðra átt
 ```c
 #include <Servo.h>  //servo library
 Servo myservo;      // create servo object to control servo
